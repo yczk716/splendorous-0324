@@ -1,0 +1,17 @@
+[build]
+  command = "vite build"
+  publish = "dist/client"
+
+[context.production]
+  command = "vite build"
+
+[context.deploy-preview]
+  command = "vite build"
+
+[context.branch-deploy]
+  command = "vite build"
+
+[dev]
+  command = "npm run dev"
+  targetPort = 3000
+  port = 8888
